@@ -1,6 +1,6 @@
-# Emin KULA || AI & Data Engineering Student | Cyber Security
+# Emin KULA || AI & Data Engineering | Cyber Security
 
-I am an AI & Data Engineering student exploring the foundations of cyber security and system programming.
+I am an AI & Data Engineer exploring the foundations of cyber security and system programming.
 
 ### Technical Proficiency
 
