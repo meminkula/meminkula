@@ -1,7 +1,5 @@
 # Emin KULA || AI & Data Engineering | Cyber Security
 
-I am an AI & Data Engineer exploring the foundations of cyber security and system programming.
-
 ### Technical Proficiency
 
 * **Offensive Security:** Actively learning to utilize and research popular cybersecurity tools. I focus on understanding the underlying logic of tools and how they interact with network protocols.
