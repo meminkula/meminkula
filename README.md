@@ -11,7 +11,7 @@ I am an AI & Data Engineer exploring the foundations of cyber security and syste
 
 ### Strategic Interests
 * **AI in SecOps:** Exploring the potential of Large Language Models (LLMs) in automating threat detection.
-* **Security Tooling:** Moving beyond pre-built tools to develop native, specialized security applications in C and eventually C++.
+* **Security Tooling:** Moving beyond pre-built tools to develop native, specialized security applications in C and C++.
 
 ### 📂 Active Development
 * [Basic-Port-Scanner](https://github.com/meminkula/Basic-Port-Scanner): A basic custom network reconnaissance tool implemented in C using the Linux Socket API.
